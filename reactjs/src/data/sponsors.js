@@ -63,13 +63,13 @@ const sponsorsDict = [
         name: "Friends and Family",
         logoSource: "https://www.liveremotesupport.net/content/wp-content/uploads/2019/03/friends-family.jpg",
         year: "2024"
-    },    {
+    },
+    {
         name: "3M",
         company_link: "https://www.3m.com/",
         logoSource: "https://news.3m.com/image/Trifecta+3M+001+Logo+CMYK_thumb.jpg",
         year: "2025"
     },
-   
     {
         name: "Gene Haas Foundation",
         company_link: "https://ghaasfoundation.org/content/ghf/en/home.html",
@@ -99,7 +99,40 @@ const sponsorsDict = [
         logoSource: "https://seeklogo.com/images/P/philips-logo-958ECE926C-seeklogo.com.png",
         year: "2025"
     },
-    
-]
+    {
+        name: "Medtronic",
+        company_link: "https://www.medtronic.com/us-en/index.html",
+        logoSource: "https://1000logos.net/wp-content/uploads/2021/09/Medtronic-Logo.png",
+        year: "2026"
+    },
+    {
+        name: "Friends and Family",
+        logoSource: "https://www.liveremotesupport.net/content/wp-content/uploads/2019/03/friends-family.jpg",
+        year: "2026"
+    },
+    {
+        name: "Friends and Family",
+        logoSource: "https://medialiteracynow.org/wp-content/uploads/2024/07/1.png",
+        year: "2026"
+    },
+    {
+        name: "Gene Haas Foundation",
+        company_link: "https://ghaasfoundation.org/content/ghf/en/home.html",
+        logoSource: "GeneHaas.png",
+        year: "2027"
+    },
+    {
+        name: "TE Connectivity",
+        company_link: "https://www.te.com/",
+        logoSource: "teconnectivity.png",
+        year: "2027"
+    },
+    {
+        name: "Medtronic",
+        company_link: "https://www.medtronic.com/us-en/index.html",
+        logoSource: "medtronic.png",
+        year: "2027"
+    }
+];
 
 export default sponsorsDict;

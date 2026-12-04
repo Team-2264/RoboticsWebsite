@@ -41,5 +41,38 @@ const newsLetterData = [
         srcOfNewsLetter: "/assets/newsletter/JanuaryNewsletter2025.pdf",
         year:"2025"
     },
+    {
+        date: "February 07, 2025",
+        srcOfImage: "/assets/newsletter/FebruaryNewsletter2025.png",
+        srcOfNewsLetter: "/assets/newsletter/FebruaryNewsletter2025.pdf",
+        year:"2025"
+    },
+  
+     {
+        date: "November 08, 2025",
+        srcOfImage: "/assets/newsletter/November2025NEWSLETTER.jpg",
+        srcOfNewsLetter: "/assets/newsletter/November2025NEWSLETTER.pdf",
+        year:"2025"
+    },
+    {
+    date: "January 2026",
+    srcOfImage: "/assets/newsletter/January2026overview.png",
+    srcOfNewsLetter: "/assets/newsletter/January2026Newsletter.pdf",
+    year: "2026"
+},
+{
+    date: "February 2026",
+    srcOfImage: "/assets/newsletter/feb2026overview.png",
+    srcOfNewsLetter: "/assets/newsletter/February2026newsletter.pdf",
+    year: "2026"
+},
+{
+    date: "October 2026",
+    srcOfImage: "/assets/newsletter/October2026Newsletter.png",
+    srcOfNewsLetter: "/assets/newsletter/October2026Newsletter.pdf",
+    year: "2026"
+},
+    
+   
 ]
 export default newsLetterData;
