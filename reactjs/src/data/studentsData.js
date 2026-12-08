@@ -456,7 +456,7 @@ const studentData = [
         year: "2027"
     },
     {
-        name: "Nikhila Kodali",
+        name: "Nikki Kodali",
         title: "Marketing Captain",
         desc: "Nikhila is passionate about spreading STEM to younger generations. She enjoys working with kids and hopes to pursue a career in biomedical engineering.",
         imgSrc: "/studentImages/NikhilaKodali.png",
